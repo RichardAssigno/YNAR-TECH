@@ -5,6 +5,6 @@
 <meta name="author" content="modinatheme">
 <meta name="description" content="Printnow - Printing Company & Design Services HTML Template">
 <!-- ======== Page title ============ -->
-<title>Printnow - Printing Company & Design Services HTML Template</title>
+<title>{{isset($title) ? $title : "YNAR TECH"}}</title>
 <!--<< Favcion >>-->
 <link rel="shortcut icon" href="assets/img/favicon.svg">
